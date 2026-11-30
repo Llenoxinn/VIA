@@ -1,6 +1,6 @@
 # ARCHITECTURE.md
 
-Status: M2 implemented (tools, leakage guard, interactive local Web UI, Gemini Flash agent loop + `via classify`). Update as code lands (P5).
+Status: M3 implemented (tools, leakage guard, interactive local Web UI, Gemini Flash agent loop + `via classify`, ClinVar eval dataset builder + manifests). Update as code lands (P5).
 
 ## Flow
 ```
@@ -41,9 +41,14 @@ src/via/
     uniprot.py     UniProtKB structural/functional features (safe fields only)
     alphafold.py   AlphaFold DB API + confidence_v6.json pLDDT
     clinvar.py     NCBI E-utilities lookup (raises EvalModeLeakageError in eval)
-eval/              (M3–M4) dataset.py, baselines.py, run.py
+eval/
+  dataset.py       (M3) deterministic ClinVar missense split builder + blinded loader
+  datasets/        (M3) pinned JSONL splits (main, secondary, post_cutoff, definite_main, dev) + manifest.json
+  baselines.py     (M4) gnomAD-only, AlphaMissense-only, LLM-no-tools baselines
+  run.py           (M4) end-to-end eval runner and results table generator
 tests/             offline, fixtures in tests/fixtures/; test_schema_and_cache.py,
-                   test_tools.py, test_leakage.py, test_web.py, test_agent.py
+                   test_tools.py, test_leakage.py, test_web.py, test_agent.py,
+                   test_eval_dataset.py
 scripts/           smoke_apis.py (LIVE: network, not run by pytest)
 data/              downloads, git-ignored
 ```

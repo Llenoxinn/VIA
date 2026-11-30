@@ -5,7 +5,7 @@ A tool-using LLM agent that reads public evidence about a human GRCh38 missense 
 > **Not a clinical tool. Not medical advice.** Public research data only.
 
 ## Status
-**M2 implemented (offline-verified)** — evidence tools, disk cache, leakage guard, Gemini Flash agent loop (`via classify`), CLI (`via inspect`, `via classify`), interactive local Web UI (`via ui`), and offline tests. Live `via classify` smoke run awaits `GEMINI_API_KEY` in `.env`. See [PLAN.md](PLAN.md).
+**M3 implemented (offline-verified)** — evidence tools, disk cache, leakage guard, Gemini Flash agent loop (`via classify`), CLI (`via inspect`, `via classify`), interactive local Web UI (`via ui`), deterministic M3 ClinVar eval splits (`eval/datasets/`), and offline tests. Live `via classify` smoke run and M4 evaluation await `GEMINI_API_KEY` in `.env`. See [PLAN.md](PLAN.md).
 
 ## Prerequisites
 - **Python 3.12+** (3.13 used here; on Windows create the venv with `py -3.13 -m venv .venv`)
@@ -32,6 +32,11 @@ via inspect 17:43094464:T:C --eval-mode
 ```powershell
 via classify 17:43094464:T:C
 via classify 17:43094464:T:C --eval-mode
+```
+
+### Rebuild M3 ClinVar evaluation datasets (requires `data/variant_summary.txt.gz`)
+```powershell
+python -m eval.dataset --input data/variant_summary.txt.gz --output eval/datasets --seed 42 --cutoff-date 2025-01-31
 ```
 
 ### Launch the interactive local Web UI
