@@ -50,7 +50,7 @@ The owner doesn't write the code, but must be able to explain the app (in an int
 
 ## 2. Git rules
 
-- **G1. Atomic commits.** Each commit does one thing and leaves the repo working. Split unrelated docs, refactors and features into separate commits. Exception: a code change and the doc update it requires go in the same commit.
+- **G1. Atomic commits.** Each commit does one thing and leaves the repo working. Within a milestone, split distinct layers (core logic + its unit tests, CLI/UI wiring, generated manifests/datasets, and `docs/devlog.md` session entries) into separate commits. Exception: a code change and the behaviour doc update it requires (`ARCHITECTURE.md`, `PLAN.md`, `README.md`) go in the same commit.
 - **G2. Conventional Commits.** `feat:`, `fix:`, `docs:`, `test:`, `refactor:`, `chore:`, with an optional scope, e.g. `feat(tools): add gnomAD frequency lookup`, `test(eval): add leakage guard test`.
 - **G3. No bulky files.** Never commit data downloads (ClinVar/AlphaMissense TSVs, VCFs, `.gz`, parquet), HTTP caches, eval run outputs, model weights, notebooks with large outputs, archives, or any single file > 1 MB without asking. Small hand-made test fixtures (< 100 KB) in `tests/fixtures/` are fine. Check `git status` and `.gitignore` before every commit.
 - **G4. No secrets.** No API keys or `.env`. Use `.env.example` with placeholder values.
