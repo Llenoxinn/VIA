@@ -16,7 +16,7 @@ Build and honestly evaluate a tool-using LLM agent that classifies **missense** 
 - Tools: Ensembl VEP (consequence), gnomAD (population frequency), AlphaMissense (score; M1 uses Ensembl VEP `?AlphaMissense=1` live endpoint, with optional local TSV index in `data/` if needed at M4), UniProt (protein features), AlphaFold DB (pLDDT confidence at the residue).
 - Every tool returns `found` / `not_found` / `error`. Errors are retried, never cached; if a key tool still errors, the answer is `uncertain` and the run is flagged (D7).
 - ClinVar used only as ground truth (and as a tool outside eval mode).
-- CLI (`via inspect`, `via ui`) + lightweight interactive local Web UI on top of the JSON output. One LLM provider: **Google Gemini Flash, free tier**, for both the agent and the no-tools baseline; every response cached; exact model version recorded (D5). Groq is a contingency, not built: switching needs a plan update (R9).
+- CLI (`via inspect`, `via classify`, `via ui`) + lightweight interactive local Web UI on top of the JSON output. One LLM provider: **Google Gemini Flash, free tier**, for both the agent and the no-tools baseline; every response cached; exact model version recorded (D5). Groq is a contingency, not built: switching needs a plan update (R9).
 
 ### 3.2 Out of scope (needs explicit user request)
 - Indels, structural variants, copy-number changes, GRCh37, non-missense variants.

@@ -1,4 +1,4 @@
-"""Command-line interface for VIA (`via inspect`, `via ui`)."""
+"""Command-line interface for VIA (`via inspect`, `via classify`, `via ui`)."""
 
 from __future__ import annotations
 
@@ -7,6 +7,7 @@ import sys
 import webbrowser
 from typing import Sequence
 
+from via.agent import GeminiAPIError, classify_variant
 from via.cache import DiskCache
 from via.runner import inspect_variant
 from via.web import create_server
@@ -27,6 +28,33 @@ def _build_parser() -> argparse.ArgumentParser:
         "--no-cache",
         action="store_true",
         help="Bypass the local .cache/ directory",
+    )
+
+    classify_p = sub.add_parser(
+        "classify",
+        help="Run the Gemini Flash agent loop to classify one GRCh38 missense SNV",
+    )
+    classify_p.add_argument("variant", help="Variant in chr:pos:ref:alt or chr-pos-ref-alt format (GRCh38)")
+    classify_p.add_argument(
+        "--eval-mode",
+        action="store_true",
+        help="Disable ClinVar tool registration and strip clinical fields from VEP (P1)",
+    )
+    classify_p.add_argument(
+        "--model",
+        default=None,
+        help="Gemini Flash model ID (overrides VIA_MODEL / default)",
+    )
+    classify_p.add_argument(
+        "--max-steps",
+        type=int,
+        default=10,
+        help="Maximum agent turns before abstaining as uncertain (default: 10)",
+    )
+    classify_p.add_argument(
+        "--no-cache",
+        action="store_true",
+        help="Bypass the local .cache/ directory for tools and LLM responses",
     )
 
     ui_p = sub.add_parser("ui", help="Launch the interactive local Web UI")
@@ -50,6 +78,22 @@ def main(argv: Sequence[str] | None = None) -> int:
             print(f"error: {exc}", file=sys.stderr)
             return 2
         print(result.model_dump_json(indent=2))
+        return 0
+
+    if args.command == "classify":
+        cache = None if args.no_cache else DiskCache()
+        try:
+            report = classify_variant(
+                args.variant,
+                eval_mode=args.eval_mode,
+                model_id=args.model,
+                cache=cache,
+                max_steps=args.max_steps,
+            )
+        except (ValueError, GeminiAPIError) as exc:
+            print(f"error: {exc}", file=sys.stderr)
+            return 2
+        print(report.model_dump_json(indent=2))
         return 0
 
     if args.command == "ui":

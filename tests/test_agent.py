@@ -19,6 +19,7 @@ from via.agent import (
     normalize_model_id,
 )
 from via.cache import DiskCache
+from via.cli import main as cli_main
 from via.schema import EvidenceItem, Report, ToolResult, Variant
 from via.tools import EvalModeLeakageError
 
@@ -523,7 +524,36 @@ def test_llm_response_cache_replays_offline_and_never_caches_errors_r5(tmp_path:
             classify_variant(VARIANT, eval_mode=True, api_key="", cache=None, client=dead_client, sleep_fn=NO_SLEEP)
 
 
-def test_normalize_model_id() -> None:
-    assert normalize_model_id('models/gemini-2.5-flash') == 'gemini-2.5-flash'
+def test_normalize_model_id_and_cli_classify(monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]) -> None:
+    assert normalize_model_id("models/gemini-2.5-flash") == "gemini-2.5-flash"
     with pytest.raises(ValueError):
-        normalize_model_id('   ')
+        normalize_model_id("   ")
+
+    fake_report = Report(
+        variant=Variant.parse(VARIANT),
+        label="likely_benign",
+        summary="Stubbed CLI report.",
+        eval_mode=True,
+        model_id="gemini-2.5-flash",
+        evidence=[
+            EvidenceItem(tool_call_id="call_001_gnomad_frequency", claim="AF > 5%", direction="benign")
+        ],
+        tool_calls=[
+            ToolResult(call_id="call_001_gnomad_frequency", tool="gnomad_frequency", status="found", data={"combined_af": 0.06})
+        ],
+    )
+    monkeypatch.setattr("via.cli.classify_variant", lambda *args, **kwargs: fake_report)
+
+    rc = cli_main(["classify", VARIANT, "--eval-mode", "--no-cache"])
+    assert rc == 0
+    out = json.loads(capsys.readouterr().out)
+    assert out["label"] == "likely_benign"
+    assert out["eval_mode"] is True
+
+    def _fail(*args: Any, **kwargs: Any) -> Report:
+        raise GeminiAPIError("GEMINI_API_KEY is not set.")
+
+    monkeypatch.setattr("via.cli.classify_variant", _fail)
+    rc_err = cli_main(["classify", VARIANT])
+    assert rc_err == 2
+    assert "GEMINI_API_KEY" in capsys.readouterr().err
