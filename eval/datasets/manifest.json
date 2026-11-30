@@ -1,0 +1,2206 @@
+{
+  "cutoff_date": "2025-01-31",
+  "pool_counts": {
+    "post_cutoff_2plus": {
+      "benign": 29289,
+      "pathogenic": 15336,
+      "total": 44625,
+      "unique_genes": 4343
+    },
+    "star_2": {
+      "benign": 39850,
+      "pathogenic": 21759,
+      "total": 61609,
+      "unique_genes": 7334
+    },
+    "star_3plus": {
+      "benign": 1556,
+      "pathogenic": 3458,
+      "total": 5014,
+      "unique_genes": 130
+    }
+  },
+  "seed": 42,
+  "source_file": "data/variant_summary.txt.gz",
+  "splits": {
+    "definite_main": {
+      "benign": 56,
+      "definite_benign": 56,
+      "definite_pathogenic": 53,
+      "definite_total": 109,
+      "pathogenic": 53,
+      "per_gene": {
+        "ABCD1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ACADVL": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ACTA1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ACTC1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ACVRL1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "AIPL1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ANO5": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "APC": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "BMPR2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "BRAF": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "BRCA1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "BRCA2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CAPN3": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "CDH1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "CDH23": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "CDKL5": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "CEP290": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CFTR": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "COCH": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "CTLA4": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "CYP1B1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "DNM2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "DYSF": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ENG": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "ETHE1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "F8": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "F9": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FBN1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GATM": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GCK": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "GFAP": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GJB2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "GP1BA": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GP1BB": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GP9": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "HBB": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "HNF1A": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "HNF4A": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "HRAS": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "IL2RG": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "IL7R": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "ITGB3": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "KCNQ4": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "KRAS": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "MAP2K1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "MLH1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "MTM1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "MTOR": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "MYBPC3": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "MYH7": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "MYO15A": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "MYO6": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "MYOC": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "NEB": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "NRAS": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "OTC": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "OTOF": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PALB2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PDHA1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "PIK3CA": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "PIK3R1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "PMS2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "PPP1CB": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PTPN11": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "RAG1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "RAG2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "RIT1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "RPGR": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "RRAS2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "RS1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "RUNX1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "RYR1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SCN2A": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "SCN3A": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "SCN8A": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SGCA": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "SGCB": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SGCG": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SHOC2": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "SOS1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "TCF4": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "TP53": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "TPM1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "UBE3A": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "USH2A": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "VHL": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "VWF": {
+          "benign": 1,
+          "pathogenic": 1
+        }
+      },
+      "total": 109,
+      "unique_genes": 87
+    },
+    "dev": {
+      "benign": 10,
+      "definite_benign": 5,
+      "definite_pathogenic": 5,
+      "definite_total": 10,
+      "pathogenic": 10,
+      "per_gene": {
+        "ABCA4": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "BRCA1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "BRCA2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "CDH23": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "CEP290": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ETHE1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FBN1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "FOXG1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "FOXN1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GP1BB": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "HBA2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "HRAS": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ITGB3": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "KCNQ4": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "MAP2K2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "MLH1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PIK3R1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SCN3A": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "UBE3A": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "USH2A": {
+          "benign": 0,
+          "pathogenic": 1
+        }
+      },
+      "total": 20,
+      "unique_genes": 20
+    },
+    "main": {
+      "benign": 100,
+      "definite_benign": 56,
+      "definite_pathogenic": 53,
+      "definite_total": 109,
+      "pathogenic": 100,
+      "per_gene": {
+        "ABCA4": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ABCD1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "ACADVL": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "ACTA1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ACTC1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ACVRL1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "ADA": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "AIPL1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "AKT3": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ANO5": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "APC": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "BMPR2": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "BRAF": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "BRCA1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "BRCA2": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "CAPN3": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "CDH1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "CDH23": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "CDKL5": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "CEP290": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "CFTR": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "COCH": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "CTLA4": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "CYP1B1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "DCLRE1C": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "DICER1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "DNM2": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "DYSF": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "ENG": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "ETHE1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "F8": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "F9": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FBN1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "FOXG1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "GAA": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "GALT": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "GAMT": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "GATM": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "GCK": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "GFAP": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GJB2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "GP1BA": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "GP1BB": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "GP9": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GUCY2D": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "HBB": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "HNF1A": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "HNF4A": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "HRAS": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "IDUA": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "IL2RG": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "IL7R": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "ITGA2B": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ITGB3": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "JAK3": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "KCNQ4": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "KRAS": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "LDLR": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "LZTR1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "MAP2K1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "MAP2K2": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "MLH1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "MRAS": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "MSH2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "MSH6": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "MT-ND5": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "MTM1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "MTOR": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "MYBPC3": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "MYH7": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "MYL2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "MYO15A": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "MYO6": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "MYO7A": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "MYOC": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "NEB": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "NRAS": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "OTC": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "OTOF": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PAH": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "PALB2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PDHA1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "PIK3CA": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "PIK3CD": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "PIK3R1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "PIK3R2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "PMS2": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "POLG": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PPP1CB": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PTEN": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "PTPN11": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "RAF1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "RAG1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "RAG2": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "RIT1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "RPE65": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "RPGR": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "RRAS2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "RS1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "RUNX1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "RYR1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "SCN1A": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "SCN2A": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "SCN3A": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "SCN8A": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SERPINC1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SGCA": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "SGCB": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SGCG": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SHOC2": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "SLC26A4": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "SLC6A8": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SLC9A6": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SOS1": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "SOS2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TCF4": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "TECTA": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TNNT2": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "TP53": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "TPM1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "UBE3A": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "USH2A": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "VHL": {
+          "benign": 1,
+          "pathogenic": 1
+        },
+        "VWF": {
+          "benign": 1,
+          "pathogenic": 1
+        }
+      },
+      "total": 200,
+      "unique_genes": 124
+    },
+    "post_cutoff": {
+      "benign": 50,
+      "definite_benign": 15,
+      "definite_pathogenic": 10,
+      "definite_total": 25,
+      "pathogenic": 50,
+      "per_gene": {
+        "ACAT2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ADAMTS2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ADCY10": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "AFF2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ALDH18A1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ALDH3A2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ALDH5A1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ALMS1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "AMER1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "AP2M1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "AP4M1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "APBB1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ARHGEF19": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ARSB": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "BBS2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "C14orf39": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "C5": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CACNA1C": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "CDKL5": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CDT1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CFHR5": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CHD3": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "CHM": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "COL6A3": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "COL7A1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "COQ9": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CPE": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CYFIP2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CYP7B1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "DAG1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "DHDDS": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "DNAJC6": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "DNMT3A": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "DRD2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ECEL1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "EIF2B2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ERBB3": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "F9": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FANCC": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FECH": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "FGF8": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FKTN": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FLCN": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FOXP4": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FUS": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GABBR2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GALNS": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "GLI2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GNAI3": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "GPT": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GPT2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GYS2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "HCK": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "HTR1A": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "IQCE": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "IQSEC1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ITGB2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "KDM3A": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "KIF21A": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "LZTFL1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "MAP3K7": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "MED25": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "MVK": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "MYL3": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "NFS1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "NRL": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "OSGEP": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "P3H2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "PHEX": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PIGG": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PIGN": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PIK3CB": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "PLS3": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "POMT2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PSEN1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "PTPN14": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "QARS1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "RCBTB1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "RIPK1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "RLBP1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ROM1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SAR1B": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SBDS": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SDR9C7": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SERPINA1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SETX": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SLC22A5": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SLC39A4": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SPATA7": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "STAG1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "STXBP1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TGDS": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "TGFB2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "TP63": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TRRAP": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TSFM": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TUBA4A": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "TUBB": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "UCHL1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "WRN": {
+          "benign": 0,
+          "pathogenic": 1
+        }
+      },
+      "total": 100,
+      "unique_genes": 100
+    },
+    "secondary": {
+      "benign": 100,
+      "definite_benign": 45,
+      "definite_pathogenic": 19,
+      "definite_total": 64,
+      "pathogenic": 100,
+      "per_gene": {
+        "ABCG8": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ADCY9": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ADD3": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ADRA2B": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "AGTPBP1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ALX1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "AMT": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ANO3": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ARV1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ATAD3B": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ATP6AP1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ATP7A": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "AVPR1B": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "BCAS4": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "BCL9L": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "BLVRB": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "BTK": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "C7": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "CADM3": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "CAMK2B": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "CANT1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CBL": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "CCM2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CDK13": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "CDKL5": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "CEP152": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CFAP69": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CHRNA7": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CHRNE": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "CHST6": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CHSY1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CLCC1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "CLCNKB": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "CLP1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "COL27A1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "COLQ": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "CRPPA": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "CTNS": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CTRL": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "CYP11B2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "DCX": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "DDB1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "DHX30": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "DMXL2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "DNAH1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "DNAI2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "DNM1L": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "DPH1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "EDA": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "EDN3": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "EIF2AK3": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "EIF2B5": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ENAM": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "EPB41": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ERBB4": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ERCC4": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ESCO2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "EXOC3L4": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "EXOSC5": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FAM151A": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "FANCD2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FAR1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FAS": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FBXO39": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "FCHO1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "FGA": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FGB": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FGF8": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FICD": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "FITM2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "FKBP10": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FKRP": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FOXC2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "FOXL2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "GAL3ST3": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GJB3": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "GPAA1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GRHL2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GRIN1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "GRIN3B": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GRM7": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "GUCA1B": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "HARS1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "HBA2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "HCN1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "HIKESHI": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "HKDC1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "HOXA13": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "HSPB1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "HYLS1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "IDO2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "IKZF1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "IPO8": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ITGA2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "KAT6A": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "KATNB1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "KBTBD13": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "KCNJ16": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "KDM5C": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "KIF7": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "KLHL3": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "KREMEN2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "KRT9": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "LRRN3": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "MAGT1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "MAS1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "MCCC2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "MED13": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "MIA3": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "MSH6": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "MTIF3": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "MTPAP": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "MVK": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "MVP": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "MYH4": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "NBEA": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "NDUFAF5": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "NDUFS1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "NDUFS4": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "NLRP7": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "NOTCH1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "NPHS1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "NUP85": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "OFD1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "OLFM2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "P4HTM": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PDE3A": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "PDE6A": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PDE6C": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PHGDH": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "PHOX2B": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PIGB": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "PISD": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "POGLUT1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "POLR1C": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PPFIA3": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "PPP1R13L": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "PPP2R1A": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PPP2R5D": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PRKAG2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PRR12": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PSEN1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PSMB8": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "PTS": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "RAG2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "RBM38": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "RFX6": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "RHBDF2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "RNF170": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "ROBO3": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "RS1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "RTTN": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SCO2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SELE": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SERPINB2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SETD5": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SETX": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SI": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SLC12A1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SLC18A2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SLC24A1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SLC24A5": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SLC26A3": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SLC2A1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SLC39A13": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SLC4A11": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SNAP25": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "SORT1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SPG7": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ST3GAL5": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "STK4": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "SUMF1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "TACSTD2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TAF2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TAP1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TBC1D2B": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TEK": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TFG": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TG": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "TMEM63B": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "TMEM70": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TPK1": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "TPM2": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "TRAPPC11": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "TREM2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TRIM17": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TRIM2": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TRIO": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "TRPA1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TRPM4": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TRPV1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TUBB2A": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "TUBB4A": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "UBA5": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "UBASH3A": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "WDR5": {
+          "benign": 0,
+          "pathogenic": 1
+        },
+        "WDR73": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ZBP1": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ZNF699": {
+          "benign": 1,
+          "pathogenic": 0
+        },
+        "ZYG11A": {
+          "benign": 1,
+          "pathogenic": 0
+        }
+      },
+      "total": 200,
+      "unique_genes": 200
+    }
+  }
+}
