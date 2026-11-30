@@ -113,6 +113,14 @@ class EvidenceItem(BaseModel):
     claim: str
     direction: EvidenceDirection = "neutral"
 
+    @field_validator("tool_call_id", "claim")
+    @classmethod
+    def _validate_non_empty(cls, value: str) -> str:
+        cleaned = value.strip()
+        if not cleaned:
+            raise ValueError("evidence tool_call_id and claim must be non-empty")
+        return cleaned
+
 
 class Report(BaseModel):
     """Structured variant classification report with grounded evidence citations."""
@@ -122,6 +130,8 @@ class Report(BaseModel):
     summary: str
     eval_mode: bool = False
     flagged_tool_error: bool = False
+    model_id: str | None = None
+    grounding_failures: int = 0
     evidence: list[EvidenceItem] = Field(default_factory=list)
     tool_calls: list[ToolResult] = Field(default_factory=list)
 
